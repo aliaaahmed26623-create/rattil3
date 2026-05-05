@@ -1,0 +1,297 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "199b015090df0a8bee9b56c24cc83255"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/s",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/s/index.html",
+        "type": "file",
+        "md5": "ae050f44bbe3ca471ba9f34ff516e81e"
+    },
+    {
+        "path": "best-online-quran-academy-the-ultimate-guide-for-parents.html",
+        "type": "file",
+        "md5": "f9c2b62cf3ff20207702248970b491c2"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "7a98983b47284718f297805bf2e971ae"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "9f46a89149421aa65f338b6b05d945e5"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "1808ab9db06a3722993c29aed3738cc8"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/posts",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/posts/1",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/1/images-1-2.jpg",
+        "type": "file",
+        "md5": "1c7754b9e33a0a53a491066b321c57b6"
+    },
+    {
+        "path": "media/posts/1/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/1/responsive/images-1-2-2xl.jpg",
+        "type": "file",
+        "md5": "6320f1c3ef372c404f84804ca4e464a7"
+    },
+    {
+        "path": "/media/posts/1/responsive/images-1-2-lg.jpg",
+        "type": "file",
+        "md5": "6320f1c3ef372c404f84804ca4e464a7"
+    },
+    {
+        "path": "/media/posts/1/responsive/images-1-2-md.jpg",
+        "type": "file",
+        "md5": "6320f1c3ef372c404f84804ca4e464a7"
+    },
+    {
+        "path": "/media/posts/1/responsive/images-1-2-sm.jpg",
+        "type": "file",
+        "md5": "6320f1c3ef372c404f84804ca4e464a7"
+    },
+    {
+        "path": "/media/posts/1/responsive/images-1-2-xl.jpg",
+        "type": "file",
+        "md5": "6320f1c3ef372c404f84804ca4e464a7"
+    },
+    {
+        "path": "/media/posts/1/responsive/images-1-2-xs.jpg",
+        "type": "file",
+        "md5": "6320f1c3ef372c404f84804ca4e464a7"
+    },
+    {
+        "path": "media/posts/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/4/lqran-laaZym.webp",
+        "type": "file",
+        "md5": "ce37679945769a012dc7e4697d19cf54"
+    },
+    {
+        "path": "media/posts/4/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/4/responsive/lqran-laaZym-2xl.webp",
+        "type": "file",
+        "md5": "bd18a5a7bd7609b96247af61203f7d49"
+    },
+    {
+        "path": "/media/posts/4/responsive/lqran-laaZym-lg.webp",
+        "type": "file",
+        "md5": "68c2e1ec392ac11f231a3c214dd25844"
+    },
+    {
+        "path": "/media/posts/4/responsive/lqran-laaZym-md.webp",
+        "type": "file",
+        "md5": "2f8917d912f0221e780a283a4c4489b7"
+    },
+    {
+        "path": "/media/posts/4/responsive/lqran-laaZym-sm.webp",
+        "type": "file",
+        "md5": "764700fb9fb70b1df9c89e8762c22777"
+    },
+    {
+        "path": "/media/posts/4/responsive/lqran-laaZym-xl.webp",
+        "type": "file",
+        "md5": "172e4f10346992a27f506900a10ae6df"
+    },
+    {
+        "path": "/media/posts/4/responsive/lqran-laaZym-xs.webp",
+        "type": "file",
+        "md5": "5bc950e4bfa373c7eed1fc6b7e511feb"
+    },
+    {
+        "path": "media/posts/5",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/posts/5/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/5/responsive/tnzyl-1-2xl.jpg",
+        "type": "file",
+        "md5": "588c1ae683afd20c59f957518920a3bd"
+    },
+    {
+        "path": "/media/posts/5/responsive/tnzyl-1-lg.jpg",
+        "type": "file",
+        "md5": "588c1ae683afd20c59f957518920a3bd"
+    },
+    {
+        "path": "/media/posts/5/responsive/tnzyl-1-md.jpg",
+        "type": "file",
+        "md5": "588c1ae683afd20c59f957518920a3bd"
+    },
+    {
+        "path": "/media/posts/5/responsive/tnzyl-1-sm.jpg",
+        "type": "file",
+        "md5": "588c1ae683afd20c59f957518920a3bd"
+    },
+    {
+        "path": "/media/posts/5/responsive/tnzyl-1-xl.jpg",
+        "type": "file",
+        "md5": "588c1ae683afd20c59f957518920a3bd"
+    },
+    {
+        "path": "/media/posts/5/responsive/tnzyl-1-xs.jpg",
+        "type": "file",
+        "md5": "588c1ae683afd20c59f957518920a3bd"
+    },
+    {
+        "path": "/media/posts/5/tnzyl-1.jpg",
+        "type": "file",
+        "md5": "e971d0e68174a2423deca9512205c7eb"
+    },
+    {
+        "path": "online-quran-academies-a-complete-guide-for-parents.html",
+        "type": "file",
+        "md5": "ff34bb13af18787f1ba1fb66ccab4ae6"
+    },
+    {
+        "path": "online-quran-academy-website-your-complete-guide-to-choosing-the-right-platform.html",
+        "type": "file",
+        "md5": "acc8e37f484c0d1cbbd34c9f620fbc17"
+    },
+    {
+        "path": "online-quran-lessons-a-practical-guide-for-effective-quran-learning.html",
+        "type": "file",
+        "md5": "72a89064449ebbdbae34b6bde93b3d4b"
+    },
+    {
+        "path": "quran-teaching-website-a-modern-way-to-learn-the-quran-effectively.html",
+        "type": "file",
+        "md5": "9318de482b464ca804ac4cca45d63096"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "74e7286da2d3b5c7e6072007e8bb576e"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "a77d4276e540493845a107e5039a31a2"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "f043e0cf6d3be6ff36cd1aff698ea92b"
+    }
+]
